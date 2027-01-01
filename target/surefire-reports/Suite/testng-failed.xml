@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="TestUtils.Listeners"/>
+  </listeners>
+  <test thread-count="5" name="End to End Framework Test(failed)" verbose="0">
+    <classes>
+      <class name="AndroidAutomation_TestScripts.eCommerceTestCase_2">
+        <methods>
+          <include name="returnToForm"/>
+          <include name="HybridMobileAutomation"/>
+          <include name="tearDown"/>
+          <include name="ConfigureAppium"/>
+        </methods>
+      </class> <!-- AndroidAutomation_TestScripts.eCommerceTestCase_2 -->
+    </classes>
+  </test> <!-- End to End Framework Test(failed) -->
+  <test thread-count="5" name="Error Validations Test(failed)" verbose="0">
+    <classes>
+      <class name="AndroidAutomation_TestScripts.eCommerceTestCase_1">
+        <methods>
+          <include name="AddToCartOperationErrorValidation"/>
+          <include name="tearDown"/>
+          <include name="ConfigureAppium"/>
+          <include name="preSetUp"/>
+          <include name="AddToCartOperationPossitiveValidation"/>
+        </methods>
+      </class> <!-- AndroidAutomation_TestScripts.eCommerceTestCase_1 -->
+    </classes>
+  </test> <!-- Error Validations Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

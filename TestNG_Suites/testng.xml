@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+<listeners>
+<listener class-name="TestUtils.Listeners"></listener>
+
+</listeners>
+
+  <test thread-count="5" name="End to End Framework Test">
+    <classes>
+      <class name="AndroidAutomation_TestScripts.eCommerceTestCase_2"/>
+    </classes>
+  </test> <!-- Test -->
+  
+   <test thread-count="5" name="Error Validations Test">
+    <classes>
+      <class name="AndroidAutomation_TestScripts.eCommerceTestCase_1"/>
+
+    </classes>
+  </test> <!-- Test -->
+  
+  
+  
+  
+   <!-- Run test on command prompt using maven commands :  mvn test -PRegression -->
+   <!-- Run test on command prompt using maven commands :  mvn test -PSmoke -->
+  
+  
+  
+  
+</suite> <!-- Suite -->
